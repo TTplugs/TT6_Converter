@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TT6 Converter Web</title>
   <meta name="description" content="DX7 SysEx to TT6 preset converter (JSON + FXP) running fully in your browser.">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
   <main class="app-shell">
@@ -13,7 +13,7 @@
       <div class="hero-text">
         <p class="kicker">TTLab</p>
         <h1>TT6 Converter</h1>
-        <p class="subtitle">DX7 SysEx to TT6 JSON/FXP. Browser-only conversion, no upload to server.</p>
+        <p class="subtitle">DX7 SysEx to TT6 R1 JSON/FXP. Browser-only conversion, no upload to server.</p>
       </div>
       <button id="themeToggle" class="button-3d ghost" type="button" aria-label="Toggle light and dark theme">Switch Theme</button>
     </header>
@@ -45,7 +45,7 @@
         </div>
 
         <div class="field">
-          <label for="templateFxp">Template FXP (optional)</label>
+          <label for="templateFxp">TT6 FXP template (optional, copies ID and version)</label>
           <input id="templateFxp" type="file" accept=".fxp,application/octet-stream">
         </div>
 
@@ -78,12 +78,12 @@
     </section>
 
     <section class="panel-3d">
-      <h2>TT6 Parameters (port order 3..33)</h2>
+      <h2>TT6 R1 · 32 controls (port order 3..34)</h2>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>#</th>
+              <th>Port</th>
               <th>Symbol</th>
               <th>Value</th>
             </tr>
@@ -98,6 +98,6 @@
     </section>
   </main>
 
-  <script src="/app.js" type="module"></script>
+  <script src="./app.js" defer></script>
 </body>
 </html>
